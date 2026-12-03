@@ -19,3 +19,7 @@ __pycache__/
 .venv/
 venv/
 .env
+
+# Local-only databases, backups, and personal shortcuts
+_local-only/
+docs/202612023---index.html
